@@ -7,7 +7,7 @@ Please visit our new wiki at:
 [wiki.hyperion-project.org](https://wiki.hyperion-project.org)
 
 And our new support forum:
-[forum.hyperion-project.org](forum.hyperion-project.org)
+[forum.hyperion-project.org](https://forum.hyperion-project.org)
 
 ### Our first tutorial to build your own ambilight WITHOUT soldering is online!
 This tutorial is made for all ambilight beginner. Over 80 pictures and good explanations are waiting!
